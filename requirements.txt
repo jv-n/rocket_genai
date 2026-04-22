@@ -1,0 +1,7 @@
+ipykernel
+ipywidgets
+pydantic
+pydantic-ai[google]
+pandas
+nest_asyncio
+tabulate
